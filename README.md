@@ -173,5 +173,5 @@ GitHub may not preview this file because of its size. However, the file can be d
 
 Chaitanya
 
-Aspiring Data Analyst | Python Developer | Machine Learning Enthusiast
+
 
